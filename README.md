@@ -484,6 +484,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > E-Commerce platforms.
 
 - <img src="https://www.mercadolibre.com.ar/favicon.ico" height="14" alt="MercadoLibre Logo" /> [Mercado Libre](https://mcp.mercadolibre.com/) - Mercado Libre's official MCP server, offering tools to interact with our marketplace, simplifying tasks and product integration.
+- <img src="https://packrift.com/cdn/shop/files/Favicon_V2.png" height="14" alt="Packrift Logo" /> **[Packrift MCP](https://github.com/Packrift/packrift-mcp)** - Remote MCP server for packaging catalog search, live pricing and inventory checks, box recommendations, shipping estimates, and cart URL creation for ecommerce packaging workflows.
 - <img src="https://shopsavvy.com/favicon.ico" height="14" alt="ShopSavvy Logo" /> **[ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server)**<sup><sup>⭐</sup></sup> - Complete product and pricing data solution for AI assistants. Search for products by barcode/ASIN/URL, access detailed product metadata, access comprehensive pricing data from thousands of retailers, view and track price history, and more. Published as `@shopsavvy/mcp-server`.
 
 <br />
